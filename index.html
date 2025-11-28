@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 4</title>
+
+</head>
+<body>
+    <h1>Виконання завдань</h1>
+    <button onclick="task1()">Завдання 1 — Середнє арифметичне</button>
+    <button onclick="task2()">Завдання 2 — Трикутник з *</button>
+    <button onclick="task3()">Завдання 3 — Максимальне число</button>
+
+
+    <script>
+        function task1() {
+            let a = Number(prompt("Введіть перше число:"));
+            let b = Number(prompt("Введіть друге число:"));
+            let c = Number(prompt("Введіть третє число:"));
+
+            if (a === b || b === c || a === c) {
+                alert("Помилка");
+                return;
+            }
+
+            let average = (a + b + c) / 3;
+            alert("Середнє арифметичне = " + average);
+        }
+
+        function task2() {
+            let height = Number(prompt("Введіть висоту трикутника (3–12):"));
+
+            if (height < 3 || height > 12 || isNaN(height)) {
+                alert("Помилка! Введіть число від 3 до 12.");
+                return;
+            }
+
+            let triangle = "";
+
+            for (let i = 1; i <= height; i++) {
+                triangle += "*".repeat(i) + "\n";
+            }
+
+            alert(triangle);
+        }
+
+        function task3() {
+            let a = Number(prompt("Введіть перше число:"));
+            let b = Number(prompt("Введіть друге число:"));
+            let c = Number(prompt("Введіть третє число:"));
+
+            let max = Math.max(a, b, c);
+
+            alert("Максимальне число: " + max);
+        }
+    </script>
+
+</body>
+</html>
